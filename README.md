@@ -1,10 +1,10 @@
 # Raúl Novo Ávila
 
-Soy estudiante y desarrollador en formación, con interés en la programación, la inteligencia artificial y especialmente el **Deep Learning**.
+Soy estudiante y programador interesado en el **aprendizaje profundo**
 
 Me gustan las matemáticas y aplicarlas a la programación.
 
-Vivo en **España** y sigo formándome para mejorar en áreas como desarrollo de software, aprendizaje automático y análisis de datos.
+Vivo en **España** y sigo estudiando para crear software.
 
 ---
 
@@ -37,7 +37,7 @@ Git | Docker | Windows | Linux | VS Code
 ## Idiomas
 
 * Español — Nativo
-* Inglés — C1, estudiando para C2
+* Inglés — B2
 
 ---
 
