@@ -4,7 +4,7 @@ Soy estudiante y programador interesado en el **aprendizaje profundo**
 
 Me gustan las matemáticas y aplicarlas a la programación.
 
-Vivo en **España** y sigo estudiando para crear software.
+Vivo en **España** y sigo estudiando.
 
 ---
 
@@ -12,7 +12,7 @@ Vivo en **España** y sigo estudiando para crear software.
 
 ### Lenguajes
 
-C | HTML | CSS | JavaScript | SQL | Python
+Python | C | SQL
 
 ### Librerías y herramientas
 
@@ -38,6 +38,12 @@ Git | Docker | Windows | Linux | VS Code
 
 * Español — Nativo
 * Inglés — B2
+
+---
+
+## Certificados
+* [CS50x](https://cs50.harvard.edu/certificates/a371c1ac-e06f-4cd4-b0a6-6903b0c3bcdd)
+* [CS50AI](https://cs50.harvard.edu/certificates/9d95eb9e-3428-47e1-8622-e8d5561621a4)
 
 ---
 
