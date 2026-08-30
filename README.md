@@ -50,3 +50,4 @@ Git | Docker | Windows | Linux | VS Code
 ## Contacto
 
 Correo: [raul.novo@proton.me](mailto:raul.novo@proton.me)
+Discord: mr4567p
